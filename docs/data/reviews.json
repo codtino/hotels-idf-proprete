@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-11-28T13:53:56+00:00",
+ "updated_at": "2026-11-29T13:57:22+00:00",
  "reviews": [
+  {
+   "id": "tripadvisor:1087020836",
+   "source": "tripadvisor",
+   "hotelKey": "af-373eb8387d",
+   "rating": 2,
+   "ratingLabel": "2/5",
+   "title": "Pas digne d'un Pullman",
+   "text": "Nous sommes descendus une nuit dans cet hôtel.\nLes avantages : Proximité avec la salle d'événements de la Défense Arena (10' à pied), le centre commercial CNIT, ainsi que la station de métro (5'). Nous avons été bien accueilli à la réception. La chambre était spacieuse.\n\nLes inconvénients : tout le reste ! Je confirme qu'un ascenseur sur 4 était en panne, notre chambre était proche de l'ascenseur : très bruyant jusque minuit. La chambre était veillotte (carrelage de la baignoire qui se décolle, une douche qui fuit, et sans pression, une baignoire avec des coups, une chasse d'eau qui ne fonctionne pas très bien, des taches sur la moquette). Le mobilier est vraiment triste et mériterait d'être remplacé.\nNous sommes passés au dessus de cela pour une nuit, et pensions nous réconforter au petit-déjeuner. Pas du tout ! Beaucoup de monde au petit-déjeuner, et les plats vides (fromage blanc, pâte à tartiner, petits pains, yaourts, etc), pas de couverts, bols, assiettes disponibles, un personnel (même s'il est resté courtois) complètement débordé par l'affluence. Il y avait un courant d'air dans la salle, qui ne nous donnait pas envie de rester et de profiter, mais plutôt d'abréger le petit-déjeuner.\nLorsqu'on se sait pas gérer un hôtel avec autant de chambres, on revoit ses prétentions, et surtout le tarif...!\n\nNous n'y retournerons plus.",
+   "reviewDate": "2026-11-28",
+   "lang": "fr",
+   "url": "https://www.tripadvisor.com/ShowUserReviews-g1934807-d229620-r1087020836-Pullman_Paris_La_Defense-La_Defense_Hauts_de_Seine_Ile_de_France.html",
+   "categories": [
+    "Moquette / tapis"
+   ],
+   "excerpts": [
+    "La chambre était veillotte (carrelage de la baignoire qui se décolle, une douche qui fuit, et sans pression, une baignoire avec des coups, une chasse d'eau qui ne fonctionne pas très bien, des taches sur la moquette)."
+   ],
+   "terms": [
+    "moquette",
+    "taches"
+   ],
+   "addedAt": "2026-11-29T13:57:22+00:00",
+   "hotelName": "HÔTEL PULLMAN PARIS LA DÉFENSE"
+  },
   {
    "id": "booking:408d8b1ddf283678",
    "source": "booking",
