@@ -1,6 +1,32 @@
 {
- "updated_at": "2026-11-30T16:34:41+00:00",
+ "updated_at": "2026-12-01T23:27:52+00:00",
  "reviews": [
+  {
+   "id": "booking:4125d6560cc0c20d",
+   "source": "booking",
+   "hotelKey": "af-06ee65d4a8",
+   "rating": 5,
+   "ratingLabel": "5/10",
+   "title": "Globalement déçu ,je m'attendais à bien mieux",
+   "text": "Négatif : Il est temps de prévoir une grande rénovation ( moquette des couloirs usée parfois jusqu'à la corde, un trou dans chaque accoudoir du fauteuil de la chambre , bonde de la baignoire complètement usée plastique apparent \r\ntout fonctionne mais n'est pas digne d'un hôtel de ce standing.\r\nPetit déjeuner : mauvais rapport qualité/prix et puis surtout à partir de 9 h 30 ( tôt quand même ! ) les serveurs commencent à débarrasser le buffet , on petit déjeune sous la pression et c'est fortement désagréable....\nPositif : La situation géographique de l'hôtel , la qualité de l'accueil ,la compétence , l'efficacité et la gentillesse du personnel",
+   "reviewDate": "2026-11-30",
+   "lang": "fr",
+   "url": "https://www.booking.com/hotel/fr/lemerietoilepar.html#tab-reviews",
+   "categories": [
+    "Moquette / tapis",
+    "Sièges / canapés"
+   ],
+   "excerpts": [
+    "Il est temps de prévoir une grande rénovation ( moquette des couloirs usée parfois jusqu'à la corde, un trou dans chaque accoudoir du fauteuil de la chambre , bonde de la baignoire complètement usée plastique apparent"
+   ],
+   "terms": [
+    "fauteuil",
+    "moquette",
+    "usee"
+   ],
+   "addedAt": "2026-12-01T23:27:52+00:00",
+   "hotelName": "HÔTEL LE MÉRIDIEN PARIS ARC DE TRIOMPHE"
+  },
   {
    "id": "tripadvisor:1087020836",
    "source": "tripadvisor",
