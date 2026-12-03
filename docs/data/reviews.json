@@ -1,6 +1,54 @@
 {
- "updated_at": "2026-12-01T23:27:52+00:00",
+ "updated_at": "2026-12-03T04:36:04+00:00",
  "reviews": [
+  {
+   "id": "tripadvisor:1087345299",
+   "source": "tripadvisor",
+   "hotelKey": "af-4d03c87bea",
+   "rating": 2,
+   "ratingLabel": "2/5",
+   "title": "Would not recommend",
+   "text": "Hotel looks nice upon arrival. \n10 mins from Disney but buses are carnage so we got Ubers! \nRoom not great, dirty carpets and dirty toilet that did not flush properly. Also bunk bed rail loose and very dangerous for a child staying on it. \nFood at breakfast very poor.\nPool was small but great for the kids. \nWouldn’t stay here again.",
+   "reviewDate": "2026-12-01",
+   "lang": "en",
+   "url": "https://www.tripadvisor.com/ShowUserReviews-g664935-d534820-r1087345299-Hotel_Dream_Castle-Magny_le_Hongre_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html",
+   "categories": [
+    "Moquette / tapis"
+   ],
+   "excerpts": [
+    "Room not great, dirty carpets and dirty toilet that did not flush properly."
+   ],
+   "terms": [
+    "carpets",
+    "dirty"
+   ],
+   "addedAt": "2026-12-03T04:36:04+00:00",
+   "hotelName": "HÔTEL DREAM CASTLE"
+  },
+  {
+   "id": "tripadvisor:1087334925",
+   "source": "tripadvisor",
+   "hotelKey": "af-4d03c87bea",
+   "rating": 1,
+   "ratingLabel": "1/5",
+   "title": "Absolutely DISGUSTING experience! Certainly not a 4 - Star hotel",
+   "text": "If I could give 0 stars I would. Where do I even begin? This hotel describes itself as a 4-star establishment, but quite frankly, I struggle to see how it can justify that rating. Our experience was nothing short of appalling, and I would strongly advise anyone considering staying here to think twice.\n\nLet’s start with the breakfast. For a hotel claiming to be 4-star, serving breakfast on plastic plates, juice in plastic tumblers and coffee in paper cups is absolutely ridiculous. Even the in-room coffee facilities were disappointing, with paper cups instead of proper mugs and wooden stirrers instead of teaspoons. The breakfast itself was practically inedible. There was absolutely nothing about the experience that resembled a 4-star standard.\n\nUnfortunately, the poor standards didn’t stop there. The staff were rude, dismissive and completely unhelpful. They don’t listen to concerns, show little interest in resolving problems and seem completely unwilling to take any accountability for what happens within their hotel. Reception, in particular, appeared to have absolutely no care or concern about the issues being raised.\n\nWhat was even more concerning was the complete lack of security and control within the hotel. Guests were reportedly walking around stealing bags (my friend was a victim), and there were incidents involving an individual being caught filming young children in the swimming pool area, resulting in the police being called. These are extremely serious safeguarding and security concerns. The hotel’s response and apparent lack of concern were absolutely shocking. Guests should be able to enjoy their holiday feeling safe, particularly when children are involved.\n\nThe behaviour of some of the other guests was equally appalling. The hotel seems to have absolutely no control over the people staying there, with little apparent effort to maintain standards of behaviour or ensure guests feel comfortable and safe.\n\nThe rooms themselves were another disappointment. The decor is tired and outdated, the carpets are disgusting and the bathrooms are inadequate. The overall accommodation falls a long way short of what you would reasonably expect from somewhere advertising itself as a 4-star hotel.\n\nA 4-star rating should represent a certain level of quality, cleanliness, service, facilities and, above all, guest safety. This hotel fails on practically every level.\n\nPoor food, appalling customer service, inadequate facilities, questionable cleanliness and extremely concerning security issues.\n\nI would not return, and I certainly would not recommend this hotel to anyone. Save your money and book somewhere that actually values its guests and takes pride in the experience it provides.\n\nThis was not the 4-star holiday we paid for. Not even close.",
+   "reviewDate": "2026-12-01",
+   "lang": "en",
+   "url": "https://www.tripadvisor.com/ShowUserReviews-g664935-d534820-r1087334925-Hotel_Dream_Castle-Magny_le_Hongre_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html",
+   "categories": [
+    "Moquette / tapis"
+   ],
+   "excerpts": [
+    "The decor is tired and outdated, the carpets are disgusting and the bathrooms are inadequate."
+   ],
+   "terms": [
+    "carpets",
+    "disgusting"
+   ],
+   "addedAt": "2026-12-03T04:36:04+00:00",
+   "hotelName": "HÔTEL DREAM CASTLE"
+  },
   {
    "id": "booking:4125d6560cc0c20d",
    "source": "booking",
