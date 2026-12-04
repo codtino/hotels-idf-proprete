@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-03T04:36:04+00:00",
+ "updated_at": "2026-12-04T05:43:54+00:00",
  "reviews": [
+  {
+   "id": "booking:a5880e219e7d9786",
+   "source": "booking",
+   "hotelKey": "af-aa11186b56",
+   "rating": 5,
+   "ratingLabel": "5/10",
+   "title": "De moins en moins bon en qualité prix",
+   "text": "Négatif : Le prix et le confort vieillissant, les peintures qui s écaillent et les moquettes usées\nPositif : L emplacement",
+   "reviewDate": "2026-12-03",
+   "lang": "fr",
+   "url": "https://www.booking.com/hotel/fr/citizenm-paris-gare-de-lyon.html#tab-reviews",
+   "categories": [
+    "Moquette / tapis"
+   ],
+   "excerpts": [
+    "Le prix et le confort vieillissant, les peintures qui s écaillent et les moquettes usées"
+   ],
+   "terms": [
+    "moquettes",
+    "usees"
+   ],
+   "addedAt": "2026-12-04T05:43:54+00:00",
+   "hotelName": "HÔTEL CITIZENM GARE DE LYON"
+  },
   {
    "id": "tripadvisor:1087345299",
    "source": "tripadvisor",
