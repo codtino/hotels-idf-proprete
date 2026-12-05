@@ -1,6 +1,54 @@
 {
- "updated_at": "2026-12-04T05:43:54+00:00",
+ "updated_at": "2026-12-05T13:59:41+00:00",
  "reviews": [
+  {
+   "id": "booking:1ce7506a1a32016f",
+   "source": "booking",
+   "hotelKey": "af-9a25d12bc1",
+   "rating": 4,
+   "ratingLabel": "4/10",
+   "title": "Never again !",
+   "text": "Négatif : It was outdated! Everything was broke (cot, bed, carpet) the carpet was very very dirty! The bathroom toilet was outdated !!\nPositif : Location only!",
+   "reviewDate": "2026-12-05",
+   "lang": "en",
+   "url": "https://www.booking.com/hotel/fr/novotel-paris-tour-eiffel.html#tab-reviews",
+   "categories": [
+    "Moquette / tapis"
+   ],
+   "excerpts": [
+    "Everything was broke (cot, bed, carpet) the carpet was very very dirty!"
+   ],
+   "terms": [
+    "carpet",
+    "dirty"
+   ],
+   "addedAt": "2026-12-05T13:59:41+00:00",
+   "hotelName": "HÔTEL NOVOTEL PARIS CENTRE TOUR EIFFEL"
+  },
+  {
+   "id": "tripadvisor:1087633307",
+   "source": "tripadvisor",
+   "hotelKey": "af-a340d7592e",
+   "rating": 2,
+   "ratingLabel": "2/5",
+   "title": "Disappointing",
+   "text": "We stayed at Disney’s Newport Bay Club and, unfortunately, found several aspects of our stay disappointing considering the  price we paid.\n\nThe check-in process was unnecessarily complicated and poorly organised. After waiting in a queue, we were advised that we would receive a text message with our room number from 3pm onwards. If we did not receive a message, we would need to return to reception and queue again. We eventually received our text at 6pm.\n\nWe also had to join a separate queue to leave our luggage, before returning and queuing again to collect it and take it to our room ourselves.\n\nThe entire process felt inefficient and unnecessarily time-consuming, particularly when travelling with young children. For a hotel of this standard and price, we would have expected a much more streamlined and welcoming arrival experience.\n\nThe hotel lobby is lovely, especially with the beautiful Christmas decorations. However, the layout of the hotel is frustrating when travelling with young children and a pram. Having to use two separate lifts to access our room when returning from breakfast or travelling to and from the parks was particularly inconvenient.\n\nThe rooms are in desperate need of refurbishment. They are very dated, the toilet had an unpleasant smell and the flush did not work properly. The shower pressure was extremely poor, and the outdated, wall-mounted, vacuum-style hairdryer was disappointing. The carpet was old and heavily stained. \n\nThere was also food that had been thrown onto our balcony, which housekeeping failed to remove during our stay.\n\nBreakfast was disappointing considering the cost. The options for children were very limited, the fruit selection was the same every morning and did not appear particularly fresh, and the cereal choices lacked variety and were not particularly appealing to young children. The coffee, however, was lovely. Do not take meal plan. \n\nThroughout Disneyland Paris, we found the food options for young children extremely limited. There was a noticeable lack of simple snacks such as fresh fruit, yoghurts, crackers or small bags of crisps.\n\nWe ended up paying €7 for a stick of five strawberries and had to purchase two because our daughter was so hungry. Paying €14 for ten strawberries felt excessive.\n\nFor a destination centred around children, it was surprising how difficult it was to find suitable snacks. Big Mickey donuts filled with Nutella or large bags of crisps seems to be the option. The same crisps flavors every shop. I would strongly recommend that families bring plenty of your own. \n\nThe character meet-and-greet booking system was also disappointing. Having to be scanned into the park before being able to book certain character experiences puts families at a disadvantage, particularly when entrance queues are already lengthy. You could still be walking towards the park while other guests are securing the available slots.\n\nThere also appeared to be very little variety in the characters available to meet, with the same characters appearing each day during our visit.\n\nThe princess and character experiences are often advertised quite vaguely, without specifying who you will meet. Given the considerable cost of some of these experiences, it would be helpful to know beforehand which characters will be present.\n\nChildren often have particular favourite princesses or characters, rather than simply wanting to meet any princess. Greater transparency and more variety would allow parents to make better-informed decisions about which experiences to book.\n\nThe Christmas atmosphere throughout the park was beautiful. The snow, Christmas music and decorations created a genuinely magical atmosphere and were undoubtedly some of the highlights of our trip.\n\nHowever, scheduling the evening light show and fireworks for 10pm during the winter months feels far too late for families with young children. By that time, children are understandably tired and cold after spending the entire day in the park.\n\nGiven how early it gets dark during winter, an earlier performance would make the experience much more accessible and enjoyable for younger children and their families.\n\nWhilst there were certainly some magical moments, particularly with the Christmas atmosphere, the overall experience fell short of our expectations.\n\nFor a destination that is marketed so heavily towards families with young children, many aspects of the experience felt surprisingly impractical and poorly suited to their needs.\n\nDisney charges premium prices, and with that comes an expectation of high standards, convenience and attention to detail. Unfortunately, we did not feel that the overall experience reflected the considerable cost of our holiday.",
+   "reviewDate": "2026-12-04",
+   "lang": "en",
+   "url": "https://www.tripadvisor.com/ShowUserReviews-g1182377-d262679-r1087633307-Disney_Newport_Bay_Club-Chessy_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html",
+   "categories": [
+    "Moquette / tapis"
+   ],
+   "excerpts": [
+    "The carpet was old and heavily stained."
+   ],
+   "terms": [
+    "carpet",
+    "stained"
+   ],
+   "addedAt": "2026-12-05T13:59:41+00:00",
+   "hotelName": "DISNEY NEWPORT BAY CLUB"
+  },
   {
    "id": "booking:a5880e219e7d9786",
    "source": "booking",
