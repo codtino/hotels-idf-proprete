@@ -1,6 +1,33 @@
 {
- "updated_at": "2026-12-08T16:14:03+00:00",
+ "updated_at": "2026-12-09T18:41:38+00:00",
  "reviews": [
+  {
+   "id": "booking:53b8629ba4dbd70f",
+   "source": "booking",
+   "hotelKey": "af-886279e90d",
+   "rating": 3,
+   "ratingLabel": "3/10",
+   "title": "Poor",
+   "text": "Négatif : Chambre avec sol encore sale (miettes, tâches, tapis usé), poussière sur les rebords. Tuyau de douche percé en haut au niveau de la connection avec le robinet, ce qui faisait que j'avais un débit d'eau ridicule et que j'ai dû passer 3x plus de temps que nécessaire dans la douche. Papier toilette déjà entamé (ça à la limite on s'en fout mais ça montre que le sens du détail n'est pas leur priorité). Absence de brosse dans les toilettes, si on n'est pas un porcos et qu'on ne veut pas laisser la femme de ménage nettoyer après son passage aux toilettes par respect pour elle, ça la fout mal.\r\n\r\nNavette hôtel - aéroport payante, hôtel situé loin du cdg val également. \r\n\r\nJ'étais également censé avoir une chambre avec un lit double (comme le prévoyait ma réservation) au final on m'a dit qu'il n'y avait plus que des chambres avec deux lits simples.\r\n\r\nPour moi cet hôtel n'était pas digne du groupe Accor.\nPositif : Le seul avantage de l'hôtel était le prix finalement (par rapport à ses concurrents du secteur géographique) mais sachez que si votre vol est tôt le matin vous allez dans tous les cas devoir trouver une solution si vous vous rendez à l'aéroport pour 4-5h00 du matin (taxi, vtc). Donc au final l'économie que vous aurez réalisé en réservant ici se réduira encore. \r\n\r\nLes navettes de l'hôtel sont également payantes 5€/personne dans un sens.",
+   "reviewDate": "2026-12-09",
+   "lang": "fr",
+   "url": "https://www.booking.com/hotel/fr/all-seasons-roissy-cdg.html#tab-reviews",
+   "categories": [
+    "Moquette / tapis"
+   ],
+   "excerpts": [
+    "Chambre avec sol encore sale (miettes, tâches, tapis usé), poussière sur les rebords."
+   ],
+   "terms": [
+    "miettes",
+    "poussiere",
+    "sale",
+    "taches",
+    "tapis"
+   ],
+   "addedAt": "2026-12-09T18:41:38+00:00",
+   "hotelName": "HÔTEL IBIS STYLES PARIS ROISSY CDG"
+  },
   {
    "id": "booking:1ce7506a1a32016f",
    "source": "booking",
