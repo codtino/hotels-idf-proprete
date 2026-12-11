@@ -1,6 +1,54 @@
 {
- "updated_at": "2026-12-10T20:35:09+00:00",
+ "updated_at": "2026-12-11T21:42:25+00:00",
  "reviews": [
+  {
+   "id": "booking:59c8a20b2c7219ec",
+   "source": "booking",
+   "hotelKey": "af-abf202f332",
+   "rating": 6,
+   "ratingLabel": "6/10",
+   "title": "Déçu des chambres et de la propreté de l’hôtel",
+   "text": "Négatif : Pas propre matelas très dur\nPositif : Hotel situé proche des parcs Disney et bon petit déjeuner",
+   "reviewDate": "2026-12-11",
+   "lang": "fr",
+   "url": "https://www.booking.com/hotel/fr/magic-circus-hotel-marne-la-vallee.html#tab-reviews",
+   "categories": [
+    "Literie / tête de lit"
+   ],
+   "excerpts": [
+    "Pas propre matelas très dur"
+   ],
+   "terms": [
+    "matelas",
+    "pas propre"
+   ],
+   "addedAt": "2026-12-11T21:42:25+00:00",
+   "hotelName": "HÔTEL MAGIC CIRCUS PARIS II"
+  },
+  {
+   "id": "booking:83dcf36d68c609b1",
+   "source": "booking",
+   "hotelKey": "af-f35b21f36e",
+   "rating": 3,
+   "ratingLabel": "3/10",
+   "title": "Hotel qui ne mérite absolument pas 4 étoiles.",
+   "text": "Négatif : Chambres et hotel en total délabrement. Peinture qui s'effrite, taches sur les moquettes.....\nPositif : Grand hall d'accueil, grand hotel.",
+   "reviewDate": "2026-12-11",
+   "lang": "fr",
+   "url": "https://www.booking.com/hotel/fr/novotel-paris-est.html#tab-reviews",
+   "categories": [
+    "Moquette / tapis"
+   ],
+   "excerpts": [
+    "Peinture qui s'effrite, taches sur les moquettes....."
+   ],
+   "terms": [
+    "moquettes",
+    "taches"
+   ],
+   "addedAt": "2026-12-11T21:42:25+00:00",
+   "hotelName": "HÔTEL NOVOTEL PARIS EST"
+  },
   {
    "id": "booking:53b8629ba4dbd70f",
    "source": "booking",
