@@ -1,6 +1,33 @@
 {
- "updated_at": "2026-12-13T19:43:58+00:00",
+ "updated_at": "2026-12-14T21:58:23+00:00",
  "reviews": [
+  {
+   "id": "booking:5898cd286c34aa91",
+   "source": "booking",
+   "hotelKey": "af-2c102cd716",
+   "rating": 5,
+   "ratingLabel": "5/10",
+   "title": "A éviter pour le manque de propreté",
+   "text": "Négatif : Trop cher si l'on compare à l'ibis Roissy, qui a des chambres beaucoup plus spacieuses er au même prix, voire moins cher.\r\nTache jaune sèche sur lunette toilettes, miettes sur la moquette, fauteuil jaune avec une très grosse tâche noire. Bref, dégoûtant.\nPositif : Le personnel",
+   "reviewDate": "2026-12-14",
+   "lang": "fr",
+   "url": "https://www.booking.com/hotel/fr/ibis-orly-aeroport.html#tab-reviews",
+   "categories": [
+    "Moquette / tapis",
+    "Sièges / canapés"
+   ],
+   "excerpts": [
+    "Tache jaune sèche sur lunette toilettes, miettes sur la moquette, fauteuil jaune avec une très grosse tâche noire."
+   ],
+   "terms": [
+    "fauteuil",
+    "miettes",
+    "moquette",
+    "tache"
+   ],
+   "addedAt": "2026-12-14T21:58:23+00:00",
+   "hotelName": "HÔTEL IBIS PARIS COEUR D'ORLY AÉROPORT"
+  },
   {
    "id": "booking:59c8a20b2c7219ec",
    "source": "booking",
