@@ -1,16 +1,16 @@
 {
  "sources": {
   "booking": {
-   "last_success": "2026-12-14T21:58:23+00:00",
-   "fetched": 34
+   "last_success": "2026-12-16T00:55:20+00:00",
+   "fetched": 36
   },
   "tripadvisor": {
-   "last_success": "2026-12-14T21:58:23+00:00",
-   "fetched": 2
+   "last_success": "2026-12-16T00:55:20+00:00",
+   "fetched": 4
   }
  },
- "last_run": "2026-12-14T21:58:23+00:00",
- "last_new": 1,
+ "last_run": "2026-12-16T00:55:20+00:00",
+ "last_new": 0,
  "errors": [],
  "hotels_tracked": 50
 }
