@@ -1,6 +1,54 @@
 {
- "updated_at": "2026-12-16T00:55:20+00:00",
+ "updated_at": "2026-12-16T15:48:01+00:00",
  "reviews": [
+  {
+   "id": "booking:a0d830298cddd5c6",
+   "source": "booking",
+   "hotelKey": "af-4d03c87bea",
+   "rating": 3,
+   "ratingLabel": "3/10",
+   "title": "Salle",
+   "text": "Négatif : Bonjour je n'ai pas apprécié les odeurs dans les couloir et c'était vraiment pas propre les chambres très mal nettoyer et moquette très très salle\nPositif : Le tarif",
+   "reviewDate": "2026-12-16",
+   "lang": "fr",
+   "url": "https://www.booking.com/hotel/fr/magic-circus-hotel-marne-la-vallee-paris.html#tab-reviews",
+   "categories": [
+    "Moquette / tapis"
+   ],
+   "excerpts": [
+    "Bonjour je n'ai pas apprécié les odeurs dans les couloir et c'était vraiment pas propre les chambres très mal nettoyer et moquette très très salle"
+   ],
+   "terms": [
+    "moquette",
+    "odeurs",
+    "pas propre"
+   ],
+   "addedAt": "2026-12-16T15:48:01+00:00",
+   "hotelName": "HÔTEL DREAM CASTLE"
+  },
+  {
+   "id": "booking:8957d2c6f67ae6a7",
+   "source": "booking",
+   "hotelKey": "af-2729bbb753",
+   "rating": 3,
+   "ratingLabel": "3/10",
+   "title": "It was unpleasant Stay and we are never booking at this hotel that’s for sure!",
+   "text": "Négatif : The careless cleaning staff! Rooms were untidy, humid that killed us, AC that’s not working & filled with dust. Spider web on the window, as well we’ve got bed bugs us and in my sister’s family room! Catastrophe!\nPositif : If it weren’t for the staff, I could say it was the worst hotel I’ve been to!",
+   "reviewDate": "2026-12-16",
+   "lang": "en",
+   "url": "https://www.booking.com/hotel/fr/ibis-paris-berthier-17a-me.html#tab-reviews",
+   "categories": [
+    "Punaises de lit"
+   ],
+   "excerpts": [
+    "Spider web on the window, as well we’ve got bed bugs us and in my sister’s family room!"
+   ],
+   "terms": [
+    "bed bugs"
+   ],
+   "addedAt": "2026-12-16T15:48:01+00:00",
+   "hotelName": "HÔTEL IBIS PARIS 17 CLICHY-BATIGNOLLES"
+  },
   {
    "id": "booking:5898cd286c34aa91",
    "source": "booking",
