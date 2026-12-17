@@ -1,6 +1,59 @@
 {
- "updated_at": "2026-12-16T15:48:01+00:00",
+ "updated_at": "2026-12-17T11:27:14+00:00",
  "reviews": [
+  {
+   "id": "booking:25375e691a375616",
+   "source": "booking",
+   "hotelKey": "af-9d1fd9fa98",
+   "rating": 3,
+   "ratingLabel": "3/10",
+   "title": "Très déçu par la propreté de la chambre",
+   "text": "Négatif : La chambre n'était pas propre: traces collantes au sol, coussins tachés, lavabo sale côté wc, et une ampoule cassée dans la salle de bain (miroir de \"star\"). Voir photos (faites à mon arrivée, je précise).\nJe n'en suis pas responsable et l'hôtel se permet de me déduire 15,60€ ! Scandaleux !\nPositif : L'hôtel est bien situé, proche métro, gare RER",
+   "reviewDate": "2026-12-16",
+   "lang": "fr",
+   "url": "https://www.booking.com/hotel/fr/h4-paris-pleyel.html#tab-reviews",
+   "categories": [
+    "Literie / tête de lit"
+   ],
+   "excerpts": [
+    "La chambre n'était pas propre: traces collantes au sol, coussins tachés, lavabo sale côté wc, et une ampoule cassée dans la salle de bain (miroir de \"star\")."
+   ],
+   "terms": [
+    "collantes",
+    "coussins",
+    "pas propre",
+    "sale",
+    "taches"
+   ],
+   "addedAt": "2026-12-17T11:27:14+00:00",
+   "hotelName": "H4 HOTEL PARIS PLEYEL"
+  },
+  {
+   "id": "tripadvisor:1089059943",
+   "source": "tripadvisor",
+   "hotelKey": "af-3ff7b7fed1",
+   "rating": 1,
+   "ratingLabel": "1/5",
+   "title": "Disgusting",
+   "text": "Blood stained mattress, unclean room, awful smell. Carpets needed cleaning. I wouldn't let a dog stay here let alone children. I got refunded my stay as the photos stated how disgusting the hotel and pool was",
+   "reviewDate": "2026-12-16",
+   "lang": "en",
+   "url": "https://www.tripadvisor.com/ShowUserReviews-g664935-d1221615-r1089059943-Explorers_Hotel-Magny_le_Hongre_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html",
+   "categories": [
+    "Literie / tête de lit"
+   ],
+   "excerpts": [
+    "Blood stained mattress, unclean room, awful smell."
+   ],
+   "terms": [
+    "mattress",
+    "smell",
+    "stained",
+    "unclean"
+   ],
+   "addedAt": "2026-12-17T11:27:14+00:00",
+   "hotelName": "HÔTEL EXPLORERS"
+  },
   {
    "id": "booking:a0d830298cddd5c6",
    "source": "booking",
