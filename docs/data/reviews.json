@@ -1,6 +1,54 @@
 {
- "updated_at": "2026-12-21T12:36:04+00:00",
+ "updated_at": "2026-12-22T12:25:01+00:00",
  "reviews": [
+  {
+   "id": "booking:ffd526853e1e8931",
+   "source": "booking",
+   "hotelKey": "af-4201916b75",
+   "rating": 5,
+   "ratingLabel": "5/10",
+   "title": "Chinches personal no habla Español",
+   "text": "Négatif : El personal de recepción ninguno hablaba tanto la mañana como la tarde español mucha dificultad para comunicarnos la habitación tenia chinches pedimos cambiar de habitación pero no nos entendían ni con traductor",
+   "reviewDate": "2026-12-21",
+   "lang": "es",
+   "url": "https://www.booking.com/hotel/fr/etap-paris-porte-de-montmartre.html#tab-reviews",
+   "categories": [
+    "Punaises de lit"
+   ],
+   "excerpts": [
+    "Chinches personal no habla Español",
+    "El personal de recepción ninguno hablaba tanto la mañana como la tarde español mucha dificultad para comunicarnos la habitación tenia chinches pedimos cambiar de habitación pero no nos entendían ni con traductor"
+   ],
+   "terms": [
+    "chinches"
+   ],
+   "addedAt": "2026-12-22T12:25:01+00:00",
+   "hotelName": "HÔTEL IBIS BUDGET PARIS PORTE DE MONTMARTRE"
+  },
+  {
+   "id": "tripadvisor:1089584120",
+   "source": "tripadvisor",
+   "hotelKey": "af-4d03c87bea",
+   "rating": 2,
+   "ratingLabel": "2/5",
+   "title": "Une expérience décevante pour un hôtel -4 étoiles",
+   "text": "Notre séjour a été marqué par plusieurs déceptions, notamment concernant le confort des chambres, l’entretien des installations et la qualité de la restauration.\n\nConcernant les chambres, plusieurs points mériteraient d’être sérieusement améliorés. Tout d’abord, la moquette devrait être remplacée, car elle dégage une odeur désagréable. La climatisation réversible diffuse un air beaucoup trop chaud. Malgré le fait d’avoir baissé le chauffage, nous avons dû dormir toute la nuit avec la fenêtre ouverte, ce qui est anormal pour un établissement de cette catégorie.\n\nEn revanche, la salle de bain était propre, ce qui constitue un point positif.\n\nLa literie est également décevante : les matelas sont inconfortables et l’on sent les ressorts lorsqu’on s’allonge, ce qui nuit considérablement à la qualité du sommeil.\n\nPar ailleurs, aucun nécessaire de toilette n’était mis à disposition dans la salle de bain. Les chaussons étaient disponibles sur demande à la réception, mais, dans un hôtel 4 étoiles, il serait plus appréciable de les trouver directement dans la chambre.\n\nLe hammam présente lui aussi des signes de vétusté, notamment avec de la peinture qui s’écaille sur les assises. De plus, les clients y entrent avec leurs propres chaussures, ce qui soulève de sérieuses questions en matière d’hygiène. La mise à disposition de tongs adaptées serait un minimum pour garantir une meilleure propreté de cet espace.\n\nConcernant la restauration, la déception est tout aussi importante. La cantine de l’hôtel ne correspond pas à ce que l’on peut attendre d’un établissement 4 étoiles. Quant au petit-déjeuner, il s’agit d’une véritable mascarade : aucune exception, une prestation très décevante et l’utilisation de verres et d’assiettes en plastique, ce qui est particulièrement regrettable pour un hôtel affichant un tel standing. Un moment que nous préférons vite oublier.\n\nJe tiens toutefois à souligner un point positif : Madame Amimata, une serveuse de la cantine, dont la gentillesse et l’amabilité ont largement contribué à rendre ce moment plus agréable. Son accueil et son attitude ont véritablement relevé le niveau du service de restauration.\n\nAu vu du standing affiché, je m’attendais à une prestation de bien meilleure qualité, aussi bien en matière de confort, d’entretien des installations que de restauration. Le décalage entre les quatre étoiles annoncées et les prestations proposées est particulièrement décevant.\n\nMalheureusement, cette expérience ne correspond pas à nos attentes et je ne suis pas certaine de souhaiter revenir dans cet établissement.",
+   "reviewDate": "2026-12-21",
+   "lang": "fr",
+   "url": "https://www.tripadvisor.com/ShowUserReviews-g664935-d534820-r1089584120-Hotel_Dream_Castle-Magny_le_Hongre_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html",
+   "categories": [
+    "Moquette / tapis"
+   ],
+   "excerpts": [
+    "Tout d’abord, la moquette devrait être remplacée, car elle dégage une odeur désagréable."
+   ],
+   "terms": [
+    "moquette",
+    "odeur"
+   ],
+   "addedAt": "2026-12-22T12:25:01+00:00",
+   "hotelName": "HÔTEL DREAM CASTLE"
+  },
   {
    "id": "booking:25375e691a375616",
    "source": "booking",
