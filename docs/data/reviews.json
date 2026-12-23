@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-22T12:25:01+00:00",
+ "updated_at": "2026-12-23T11:59:15+00:00",
  "reviews": [
+  {
+   "id": "booking:6ffcdd3581b005b9",
+   "source": "booking",
+   "hotelKey": "af-abf202f332",
+   "rating": 5,
+   "ratingLabel": "5/10",
+   "title": "Passable",
+   "text": "Négatif : mon seul soucis et la propreté de la chambre je suis arrivé dans une chambre où la moquette était taché.\nPositif : J’ai aimais la grandeur et le personnel sait accueillir",
+   "reviewDate": "2026-12-22",
+   "lang": "fr",
+   "url": "https://www.booking.com/hotel/fr/magic-circus-hotel-marne-la-vallee.html#tab-reviews",
+   "categories": [
+    "Moquette / tapis"
+   ],
+   "excerpts": [
+    "mon seul soucis et la propreté de la chambre je suis arrivé dans une chambre où la moquette était taché."
+   ],
+   "terms": [
+    "moquette",
+    "tache"
+   ],
+   "addedAt": "2026-12-23T11:59:15+00:00",
+   "hotelName": "HÔTEL MAGIC CIRCUS PARIS II"
+  },
   {
    "id": "booking:ffd526853e1e8931",
    "source": "booking",
