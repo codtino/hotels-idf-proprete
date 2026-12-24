@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-23T11:59:15+00:00",
+ "updated_at": "2026-12-24T12:07:56+00:00",
  "reviews": [
+  {
+   "id": "booking:3c276e6a6014e827",
+   "source": "booking",
+   "hotelKey": "af-4201916b75",
+   "rating": 3,
+   "ratingLabel": "3/10",
+   "title": "Kort en skeer",
+   "text": "Négatif : De bedbugs en de plek\nPositif : De bedbugs en te klein en de plek waar de hotel was is niet goed",
+   "reviewDate": "2026-12-23",
+   "lang": "nl",
+   "url": "https://www.booking.com/hotel/fr/etap-paris-porte-de-montmartre.html#tab-reviews",
+   "categories": [
+    "Punaises de lit"
+   ],
+   "excerpts": [
+    "De bedbugs en de plek",
+    "De bedbugs en te klein en de plek waar de hotel was is niet goed"
+   ],
+   "terms": [
+    "bedbugs"
+   ],
+   "addedAt": "2026-12-24T12:07:56+00:00",
+   "hotelName": "HÔTEL IBIS BUDGET PARIS PORTE DE MONTMARTRE"
+  },
   {
    "id": "booking:6ffcdd3581b005b9",
    "source": "booking",
