@@ -1,6 +1,31 @@
 {
- "updated_at": "2026-12-26T11:26:31+00:00",
+ "updated_at": "2026-12-27T11:36:26+00:00",
  "reviews": [
+  {
+   "id": "booking:580f7229c07bc166",
+   "source": "booking",
+   "hotelKey": "af-099bb94373",
+   "rating": 4,
+   "ratingLabel": "4/10",
+   "title": "1-Sterne-Niveau zum 4 Sterne Preis",
+   "text": "Négatif : Zimmer veraltet und dreckig. Bad Utensilien nicht ausgetauscht und überall Haare von den Vorbesuchern. Fleckiger und dreckiger Teppich.\nPositif : Lage in Nähe zum Park",
+   "reviewDate": "2026-12-26",
+   "lang": "de",
+   "url": "https://www.booking.com/hotel/fr/disney-39-s-santa-fe-r.html#tab-reviews",
+   "categories": [
+    "Moquette / tapis"
+   ],
+   "excerpts": [
+    "Fleckiger und dreckiger Teppich."
+   ],
+   "terms": [
+    "dreckiger",
+    "fleckiger",
+    "teppich"
+   ],
+   "addedAt": "2026-12-27T11:36:26+00:00",
+   "hotelName": "DISNEY HÔTEL SANTA FE"
+  },
   {
    "id": "booking:3c276e6a6014e827",
    "source": "booking",
