@@ -1,6 +1,55 @@
 {
- "updated_at": "2026-12-27T11:36:26+00:00",
+ "updated_at": "2026-12-28T13:55:03+00:00",
  "reviews": [
+  {
+   "id": "booking:a57274856cee4333",
+   "source": "booking",
+   "hotelKey": "af-2c102cd716",
+   "rating": 6,
+   "ratingLabel": "6/10",
+   "title": "Troppo caro per quanto offerto",
+   "text": "Négatif : Moquette sporca stanza con odore di chiuso assa del water rotta",
+   "reviewDate": "2026-12-27",
+   "lang": "it",
+   "url": "https://www.booking.com/hotel/fr/ibis-orly-aeroport.html#tab-reviews",
+   "categories": [
+    "Moquette / tapis"
+   ],
+   "excerpts": [
+    "Moquette sporca stanza con odore di chiuso assa del water rotta"
+   ],
+   "terms": [
+    "moquette",
+    "odore",
+    "sporca"
+   ],
+   "addedAt": "2026-12-28T13:55:03+00:00",
+   "hotelName": "HÔTEL IBIS PARIS COEUR D'ORLY AÉROPORT"
+  },
+  {
+   "id": "booking:7667a1f7463304ad",
+   "source": "booking",
+   "hotelKey": "af-9073bf9855",
+   "rating": 5,
+   "ratingLabel": "5/10",
+   "title": "Definitely not a 4 or 5 star hotel",
+   "text": "Négatif : Not a luxury hotel but more of a touristy hotel. Booked a hotel room with view in advance more than 6 months ago but was only given a subpar room on the first floor. Not worth the money. Carpet had some stains. Bathroom is a wet bathroom that reminds me of one you see in hospitals. Their restaurant was not extraordinary.\nPositif : Location",
+   "reviewDate": "2026-12-27",
+   "lang": "xu",
+   "url": "https://www.booking.com/hotel/fr/tour-eiffel.html#tab-reviews",
+   "categories": [
+    "Moquette / tapis"
+   ],
+   "excerpts": [
+    "Carpet had some stains."
+   ],
+   "terms": [
+    "carpet",
+    "stains"
+   ],
+   "addedAt": "2026-12-28T13:55:03+00:00",
+   "hotelName": "HÔTEL PULLMAN PARIS TOUR EIFFEL"
+  },
   {
    "id": "booking:580f7229c07bc166",
    "source": "booking",
