@@ -1,6 +1,54 @@
 {
- "updated_at": "2026-12-30T12:33:29+00:00",
+ "updated_at": "2026-12-31T12:52:38+00:00",
  "reviews": [
+  {
+   "id": "booking:6a5d1a09ed9f8a65",
+   "source": "booking",
+   "hotelKey": "af-4d03c87bea",
+   "rating": 5,
+   "ratingLabel": "5/10",
+   "title": "Cheaper than a Disney hotel but you felt that in the quality of the stay.",
+   "text": "Négatif : Hotel rooms were tired. Our shower fitting was broken, the bedroom carpet was heavily stained, the AC wasn’t working and the pillows were bricks! \nThe gym was only open from 10am which rendered a chance of an early morning workout before a day at the parks (which is the only reason anyone stays there) out of the question. \nBreakfast buffet food was average. Nothing to write home about.\nPositif : Staff were excellent.",
+   "reviewDate": "2026-12-30",
+   "lang": "en",
+   "url": "https://www.booking.com/hotel/fr/magic-circus-hotel-marne-la-vallee-paris.html#tab-reviews",
+   "categories": [
+    "Moquette / tapis"
+   ],
+   "excerpts": [
+    "Our shower fitting was broken, the bedroom carpet was heavily stained, the AC wasn’t working and the pillows were bricks!"
+   ],
+   "terms": [
+    "carpet",
+    "stained"
+   ],
+   "addedAt": "2026-12-31T12:52:38+00:00",
+   "hotelName": "HÔTEL DREAM CASTLE"
+  },
+  {
+   "id": "tripadvisor:1090484593",
+   "source": "tripadvisor",
+   "hotelKey": "af-2729bbb753",
+   "rating": 1,
+   "ratingLabel": "1/5",
+   "title": "Da evitare e starci lontani.",
+   "text": "ESPERIENZA PESSIMA – HOTEL ASSOLUTAMENTE SCONSIGLIATO! \n\nLa nostra esperienza presso l’ibis Paris 17 Clichy-Batignolles è stata estremamente deludente, ben al di sotto di qualsiasi aspettativa.\n\nAl nostro arrivo ci è stata assegnata una camera in condizioni igieniche inaccettabili: moquette a terra visibilmente molto sporca, bagno in condizioni pessime, peli sul lavandino e presenza di muffa in diverse zone.\n\nCome se non bastasse, la porta del bagno aveva la maniglia rotta e non era possibile nemmeno chiuderla correttamente. Un disagio ulteriore che dimostra la totale mancanza di attenzione alla manutenzione delle camere.\n\nDi fronte a questa situazione, ci siamo rivolti immediatamente alla reception per segnalare i problemi e chiedere una soluzione. L’addetta all’accoglienza ci ha quindi assegnato un’altra camera, ma purtroppo anche questa presentava sostanzialmente le stesse condizioni della precedente.\n\nLe porte sono visibilmente rovinate, marce e scorticate, mentre gli arredi risultano estremamente datati e trascurati. Nel complesso, la struttura dà un’impressione di degrado e di totale mancanza di manutenzione.\n\nA quel punto, stanchi e delusi, abbiamo deciso di accontentarci per trascorrere la notte, con la ferma intenzione di lasciare la struttura appena possibile e cercare un’altra sistemazione.\n\nTrovo inaccettabile che una struttura alberghiera appartenente a una catena internazionale come ibis possa offrire camere e ambienti in queste condizioni. La pulizia, l’igiene e la manutenzione dovrebbero essere requisiti fondamentali, non servizi opzionali.\n\nNon si tratta di cercare il lusso, ma semplicemente di pretendere una camera pulita, un bagno funzionante e condizioni dignitose per poter soggiornare.\n\nLa nostra esperienza è stata pessima sotto ogni punto di vista. Non consiglierei assolutamente questo hotel a nessuno e, personalmente, non ci tornerei mai più.\n\nUNA STELLA È GIÀ FIN TROPPO GENEROSA. SCONSIGLIATO!",
+   "reviewDate": "2026-12-30",
+   "lang": "it",
+   "url": "https://www.tripadvisor.com/ShowUserReviews-g187147-d197525-r1090484593-Ibis_Paris_17_Clichy_Batignolles-Paris_Ile_de_France.html",
+   "categories": [
+    "Moquette / tapis"
+   ],
+   "excerpts": [
+    "Al nostro arrivo ci è stata assegnata una camera in condizioni igieniche inaccettabili: moquette a terra visibilmente molto sporca, bagno in condizioni pessime, peli sul lavandino e presenza di muffa in diverse zone."
+   ],
+   "terms": [
+    "moquette",
+    "sporca"
+   ],
+   "addedAt": "2026-12-31T12:52:38+00:00",
+   "hotelName": "HÔTEL IBIS PARIS 17 CLICHY-BATIGNOLLES"
+  },
   {
    "id": "booking:a57274856cee4333",
    "source": "booking",
